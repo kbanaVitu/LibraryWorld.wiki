@@ -6,7 +6,7 @@
 ## Victor Lopes Mendes - 509736
 
 # CLIENTES
-Serviços privados ou públicos que tenham uma biblioteca
+Serviços privados ou públicos que tenham biblioteca(s) e desejam um software para facilitar o gerenciamento e serviços da mesma.
 
 # USUÁRIOS
-Gestor da biblioteca, bibliotecários e eventuais leitores
+Gestor da biblioteca, bibliotecários e eventuais leitores.
