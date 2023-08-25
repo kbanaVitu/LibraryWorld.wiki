@@ -2,9 +2,5 @@ Library Manager é um sistema para oferecer mais facilidade de gerenciamento de 
 
 # Tabela de conteúdo
 
-## EQUIPE
-### André Oliveira Santor
-### Jarod Bezerra Lima
-### Luis Eduardo Martins
-### Pedro Henrique Macedo
-### Victor Lopes Mendes
+
+(https://github.com/kbanaVitu/LibraryManager/wiki/Apresenta%C3%A7%C3%A3o#equipe)
