@@ -5,8 +5,8 @@
 ## Pedro Henrique Macedo
 ## Victor Lopes Mendes
 
-# Clientes
+# CLIENTES
 
 
-# Usuários
+# USUÁRIOS
 Eventuais funcionários da biblioteca e pessoas que alugarem os livros
