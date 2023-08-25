@@ -6,7 +6,7 @@
 ## Victor Lopes Mendes - 509736
 
 # CLIENTES
-
+Serviços privados ou públicos que tenham uma biblioteca
 
 # USUÁRIOS
-Eventuais funcionários da biblioteca e pessoas que alugarem os livros
+Gestor da biblioteca, bibliotecários e eventuais leitores
