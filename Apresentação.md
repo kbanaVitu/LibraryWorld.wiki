@@ -3,7 +3,7 @@ Library Manager é um sistema para oferecer mais facilidade de gerenciamento de 
 # Tabela de conteúdo
 
 ## EQUIPE
-### André Oliveira Santor
+### André Oliveira Santos
 ### Jarod Bezerra Lima
 ### Luis Eduardo Martins
 ### Pedro Henrique Macedo
