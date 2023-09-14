@@ -14,7 +14,7 @@
 1. O usuário deve colocar sua senha
 1. O sistema deve registrar o aluguel
 
-* ### Reservar livro - CDU100
+* ### Reservar livro - CDU008
 1. O usuário deve se identificar
 1. O usuário deve informar o nome do livro
 1. Livro deve ser colocado na lista de reservas
