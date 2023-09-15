@@ -1,4 +1,4 @@
-* Projeto:
+* **Projeto:**
 
 Falta de suporte das operadoras para a comunicação, levando a atrasos e problemas.
 Mudanças frequentes nos requisitos causando atrasos e confusão.
@@ -7,13 +7,13 @@ Perda de investimento devido ao progresso insatisfatório.
 Estouro do tempo estimado e aumento dos custos.
 Falta de comprometimento da equipe afetando qualidade e prazos.
 
-* Negócio:
+* **Negócio:**
 
 Riscos legais por falta de privacidade em tratamento de dados.
 Verba insuficiente para produção afetando metas e demanda.
 Necessidade de conformidade legal e opções de financiamento.
 
-* Riscos Técnicos: 
+* **Riscos Técnicos:** 
 
 Interrupções de Serviço: Falhas no servidor ou problemas técnicos podem levar a interrupções no acesso ao sistema,
  afetando a disponibilidade para os usuários.
