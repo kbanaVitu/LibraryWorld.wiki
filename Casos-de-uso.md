@@ -4,7 +4,11 @@
 
 # Casos de uso resumidos
 * ### Registrar Usuário - CDU010
-1. É fornecido um e-mail e uma senha
+1. Usuário informa o e-mail
+1. Usuário informa nome completo
+1. Usuário informa nome de exibição
+1. Usuário informa a senha
+1. Usuário Informa a senha de novo para confirmação
 1. Deve-se aceitar os termos e condições do cadastro
 1. O sistema deve cadastrar o usuário
 
