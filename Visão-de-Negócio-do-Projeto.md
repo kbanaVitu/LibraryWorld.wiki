@@ -7,6 +7,6 @@ O objetivo principal do Library Manager é simplificar e otimizar as operações
 * **Recursos de busca avançados**
 * **Registros precisos dos membros**
 * **Geração de relatórios e análises**
-* **notificações automatizadas para informar aos usuários sobre eventos importantes**
+* **Notificações automatizadas para informar aos usuários sobre eventos importantes**
 
 O Library Manager é uma solução abrangente que visa modernizar a forma como as bibliotecas são administradas e acessadas. Estamos comprometidos em simplificar as operações e enriquecer a experiência de leitura para todos os usuários.
