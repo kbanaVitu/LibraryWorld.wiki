@@ -41,19 +41,6 @@
 * 1. Termo não existe no banco de dados
 * * * Sistema informa que não encontrou nada
 
-### Histórico dos Usuários - CDU012
-* **Ator principal:** Admnistrador
-* **Interessados:**
-* * Admnistrador deseja pesquisar por um livro ou autor
-* **Fluxo Principal:**
-* * A funcionalidade "Buscar" é acessada
-* * Usuário informa o termo de busca
-* * Sistema checa se o termo existe no banco de dados
-* * Sistema exibe as informações referentes ao termo buscado
-* **Fluxo Alternativo:**
-* 1. Termo não existe no banco de dados
-* * * Sistema informa que não encontrou nada
-
 
 # Casos de uso informais
 * ### Visualizar a Lotação da Biblioteca - CDU004
