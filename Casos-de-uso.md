@@ -28,10 +28,23 @@
 * * Sistema exige que o usuário informe seu e-mail e senha atual para confirmação
 * * Sistema realiza as modificações
 
-### Buscar - CDU008
+### Busca - CDU008
 * **Ator principal:** Usuário
 * **Interessados:**
 * * Usuário deseja pesquisar por um livro ou autor
+* **Fluxo Principal:**
+* * A funcionalidade "Busca" é acessada
+* * Usuário informa o termo de busca
+* * Sistema checa se o termo existe no banco de dados
+* * Sistema exibe as informações referentes ao termo buscado
+* **Fluxo Alternativo:**
+* 1. Termo não existe no banco de dados
+* * * Sistema informa que não encontrou nada
+
+### Histórico dos Usuários - CDU012
+* **Ator principal:** Admnistrador
+* **Interessados:**
+* * Admnistrador deseja pesquisar por um livro ou autor
 * **Fluxo Principal:**
 * * A funcionalidade "Buscar" é acessada
 * * Usuário informa o termo de busca
@@ -71,12 +84,10 @@ O sistema, ao fim de cada mês, gera um relatório com análises de todos os liv
 1. Sistema exclui a conta do usuário.
 
 * ### Aluguel de livro - CDU001
-1. O usuário deve se identificar
-1. O usuário deve informar o nome e id do livro
-1. O usuário deve colocar sua senha
-1. O sistema deve registrar o aluguel
+1. Administrador informa nome do usuário e identificador do livro
+1. Usuário informa sua senha
+1. O sistema registra o aluguel
 
 * ### Reservar livro - CDU009
-1. O usuário deve se identificar
-1. O usuário deve informar o nome do livro
-1. Livro deve ser colocado na lista de reservas
+1. Usuário seleciona a opção "Reservar livro" na página de um livro
+1. Sistema marca o livro como reservado ao usuário por um período de tempo
