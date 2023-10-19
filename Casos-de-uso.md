@@ -44,7 +44,7 @@
 * 1. Termo não existe no banco de dados
 * * * Sistema informa que não encontrou nada
 
-### Notificar - CDU008
+### Notificar - CDU013
 * **Pré-requisito:** Ter uma conta no sistema
 * **Ator principal:** Sistema
 * **Interessados:**
