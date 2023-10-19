@@ -1,6 +1,8 @@
 # Casos de uso completos
 
 # Casos de uso informais
+* ### Gerar relatórios e análises - CDU007
+O sistema, ao fim de cada mês, gera um relatório com analises de todos os livros que foram alugados ou reservados, apresentando o título do livro, data máxima de devolução para que não seja aplicado uma taxa sobre ele e nome do usuário que alugou esse livro.
 
 # Casos de uso resumidos
 * ### Registrar Usuário - CDU010
