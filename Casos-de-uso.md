@@ -51,6 +51,11 @@ O sistema, ao fim de cada mês, gera um relatório com analises de todos os livr
 1. Deve-se aceitar os termos e condições do cadastro
 1. O sistema deve cadastrar o usuário
 
+* ### Remoção de conta - CDU011
+1. Usuário acessa a opção "Excluir conta".
+1. Sistema abre uma janela e pede para que o usuário informe seu e-mail e senha.
+1. Sistema exclui a conta do usuário.
+
 * ### Aluguel de livro - CDU001
 1. O usuário deve se identificar
 1. O usuário deve informar o nome e id do livro
@@ -61,8 +66,3 @@ O sistema, ao fim de cada mês, gera um relatório com analises de todos os livr
 1. O usuário deve se identificar
 1. O usuário deve informar o nome do livro
 1. Livro deve ser colocado na lista de reservas
-
-* ### Remoção de conta - CDU011
-1. Usuário acessa a opção "Excluir conta".
-1. Sistema abre uma janela e pede para que o usuário informe seu e-mail e senha.
-1. Sistema exclui a conta do usuário.
