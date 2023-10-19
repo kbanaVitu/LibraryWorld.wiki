@@ -16,7 +16,7 @@
 * 2. Senha informada não está vinculada ao e-mail informado
 * * * Sistema pede para que o usuário informe um e-mail ou senha válidos
 
-### Edição de conta - CDU003
+### Edição de conta - CDU004
 * **Pré-requisito:** Ter uma conta no sistema
 * **Ator principal:** Usuário
 * **Interessados:**
@@ -30,7 +30,7 @@
 * * Sistema exige que o usuário informe seu e-mail e senha atual para confirmação
 * * Sistema realiza as modificações
 
-### Busca - CDU008
+### Busca - CDU006
 * **Ator principal:** Usuário
 * **Interessados:**
 * * Usuário deseja pesquisar por um livro ou autor
@@ -44,7 +44,7 @@
 * 1. Termo não existe no banco de dados
 * * * Sistema informa que não encontrou nada
 
-### Notificar - CDU013
+### Notificar - CDU011
 * **Pré-requisito:** Ter uma conta no sistema
 * **Ator principal:** Sistema
 * **Interessados:**
@@ -58,20 +58,20 @@
 * * * Livro marcado pelo usuário fica disponível
 
 # Casos de uso informais
-* ### Visualizar a Lotação da Biblioteca - CDU004
-O administrador pode adicionar a situação da biblioteca no sistema, em relação a quantidade de pessoas, para que os usuários possam visualizar como está sua ocupação. 
-
-* ### Consultar Disponibilidade de um Livro - CDU005
-Caso um usuário queira saber quais livros estão disponíveis ou quando determinado livro vai chegar à biblioteca, ele pode consultar o sistema e marcar o livro como de seu interesse para que seja notificado quando o livro estiver disponível.
-
-* ### Associação ao Usuário - CDU006
+* ### Associação ao Usuário - CDU009
 Para que não aconteça de livros serem alugados ou reservados por um usuário e essas requisições entrem na conta de outro usuário, o sistema faz uma associação entre o pedido do usuário e o usuário para evitar que esses erros aconteçam. 
 
-* ### Gerar Relatórios e Análises - CDU007
+* ### Consultar Disponibilidade de um Livro - CDU010
+Caso um usuário queira saber quais livros estão disponíveis ou quando determinado livro vai chegar à biblioteca, ele pode consultar o sistema e marcar o livro como de seu interesse para que seja notificado quando o livro estiver disponível.
+
+* ### Gerar Relatórios e Análises - CDU012
 O sistema, ao fim de cada mês, gera um relatório com análises de todos os livros que foram alugados ou reservados, apresentando o título do livro, data de devolução e nome do usuário que alugou esse livro.
 
+* ### Visualizar a Lotação da Biblioteca - CDU013
+O administrador pode adicionar a situação da biblioteca no sistema, em relação a quantidade de pessoas, para que os usuários possam visualizar como está sua ocupação. 
+
 # Casos de uso resumidos
-* ### Registrar Usuário - CDU010
+* ### Criação de conta - CDU001
 1. Usuário informa o e-mail
 1. Usuário informa nome completo
 1. Usuário informa nome de exibição
@@ -80,16 +80,16 @@ O sistema, ao fim de cada mês, gera um relatório com análises de todos os liv
 1. Usuário aceita os termos e condições do cadastro
 1. Sistema cadastra o usuário
 
-* ### Remoção de conta - CDU011
+* ### Remoção de conta - CDU005
 1. Usuário acessa a opção "Excluir conta".
 1. Sistema abre uma janela e pede para que o usuário informe seu e-mail e senha.
 1. Sistema exclui a conta do usuário.
 
-* ### Aluguel de livro - CDU001
+* ### Reservar livro - CDU007
+1. Usuário seleciona a opção "Reservar livro" na página de um livro
+1. Sistema marca o livro como reservado ao usuário por um período de tempo
+
+* ### Aluguel de livro - CDU008
 1. Administrador informa nome do usuário e identificador do livro
 1. Usuário informa sua senha
 1. Sistema registra o aluguel
-
-* ### Reservar livro - CDU009
-1. Usuário seleciona a opção "Reservar livro" na página de um livro
-1. Sistema marca o livro como reservado ao usuário por um período de tempo
