@@ -15,7 +15,7 @@
 * 2. Senha informada não está vinculada ao e-mail informado
 * * * Sistema pede para que o usuário informe um e-mail ou senha válidos
 
-### Edição de conta - CDU004
+### Edição de conta - CDU003
 * **Pré-requisito:** Ter uma conta no sistema
 * **Ator principal:** Usuário
 * **Interessados:**
