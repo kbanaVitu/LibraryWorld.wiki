@@ -1,4 +1,32 @@
 # Casos de uso completos
+### Login - CDU002
+* **Pré-requisito:** Ter uma conta no sistema
+* **Ator principal:** Usuário
+* **Interessados:**
+* * Usuário deseja utilizar as funcionalidades da aplicação
+* **Fluxo Principal:**
+* * Usuário informa seu e-mail e sua senha
+* * Sistema verifica se o e-mail existe no sistema
+* * Sistema verifica se a senha informada é a mesma senha vinculada aquele e-mail
+* * Sistema permite o acesso do usuário a sua conta
+* **Fluxo Alternativo:**
+* 1. E-mail não existe no sistema
+* * * Sistema pede para que o usuário informe um e-mail ou senha válidos
+* 2. Senha informada não está vinculada ao e-mail informado
+* * * Sistema pede para que o usuário informe um e-mail ou senha válidos
+
+### Edição de conta - CDU004
+* **Pré-requisito:** Ter uma conta no sistema
+* **Ator principal:** Usuário
+* **Interessados:**
+* * Usuário deseja fazer modificações na sua conta
+* **Fluxo Principal:**
+* * Usuário acessa a funcionalidade de Edição de conta
+* * Usuário informa novo nome para conta
+* * Usuário informa novo e-mail para conta
+* * Usuário informa nova senha para conta
+* * Sistema exige que o usuário informe seu e-mail e senha atual para confirmação
+* * Sistema realiza as modificações
 
 # Casos de uso informais
 * ### Visualizar a Lotação da Biblioteca - CDU004
