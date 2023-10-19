@@ -52,7 +52,8 @@
 * **Garantia de sucesso**: O aplicativo envia notificação quando algo relacionado ao usuário acontece no sistema
 * **Fluxo Principal:**
 * * Sistema notifica o usuário dos seguintes ocorridos:
-* * * Data de devolução de um livro expira
+* * * Data de devolução está próxima
+* * * Data de devolução expira
 * * * Período de reserva chega ao fim
 * * * Livro marcado pelo usuário fica disponível
 
