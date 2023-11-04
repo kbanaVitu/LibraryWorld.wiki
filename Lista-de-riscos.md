@@ -2,7 +2,6 @@
 
 # **Em relação ao projeto:**
 
-* Falta de suporte das operadoras para a comunicação, levando a atrasos e problemas.
 * Mudanças frequentes nos requisitos causando atrasos e confusão.
 * Insatisfação do cliente impactando a reputação e confiança.
 * Perda de investimento devido ao progresso insatisfatório.
