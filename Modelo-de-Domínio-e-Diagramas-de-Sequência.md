@@ -5,9 +5,9 @@
 
 # Diagramas de Sequência
 ### Criação de Conta - CDU001
-![Diagramas de Sequencia-Página-1](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/1312f6d6-50b1-4ef6-b26d-188621a46bcc)
+![Diagrama de Casos de Uso-Página-4](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/bfaf2b29-e640-4369-9589-a42920e5ec50)
 ### Login - CDU002
-![Diagramas de Sequencia-Página-2 (2)](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/63e92b4f-88d9-40d9-9214-537e5c2cadc3)
+![Diagrama de Casos de Uso-Página-1](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/9b62e75e-7447-4ad8-b53f-6f0b090b6c2d)
 ### Resevar Livro - CDU007
 ![Diagrama de Sequencia APS-Página-3](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/0f3ad329-5ea2-418d-94f1-b13f19a0ba5d)
 ### Alugar Livro - CDU008
