@@ -2,7 +2,7 @@
 ### Lista de categorias
 
 ### Modelo de Domínio
-![Modelo de Domínio (APS) 2](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/0fb29707-c890-4e54-983c-fc76b85d8dca)
+![Modelo de Domínio (APS) 3](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/363b3afa-0d2b-42a8-b5fd-00883af8c552)
 # Diagramas de Sequência
 ### Criação de Conta - CDU001
 ![Diagrama de Casos de Uso-Página-4](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/bfaf2b29-e640-4369-9589-a42920e5ec50)
