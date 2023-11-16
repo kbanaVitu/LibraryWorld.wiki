@@ -1,6 +1,6 @@
 # Modelo de Domínio
 ### Lista de categorias
-
+![image](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/8817bb92-5e09-40c1-a972-8d808c89ba8f)
 ### Modelo de Domínio
 ![Modelo de Domínio (APS) 3](https://github.com/kbanaVitu/LibraryWorld/assets/143278264/363b3afa-0d2b-42a8-b5fd-00883af8c552)
 # Diagramas de Sequência
